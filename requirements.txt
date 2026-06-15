@@ -1,0 +1,6 @@
+# Add course and project dependencies here as needed.
+# Example:
+# google-genai
+# python-dotenv
+# jupyter
+# pytest

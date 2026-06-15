@@ -1,0 +1,8 @@
+[project]
+name = "5-day-ai-agents-intensive-google-kaggle"
+version = "0.1.0"
+description = "Learning repo for Google/Kaggle 5-Day AI Agents Intensive Course"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
